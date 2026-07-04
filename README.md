@@ -1,15 +1,15 @@
-# 🛒 Mobile POS & Billing App 
+# Mobile POS & Billing App 
 
 A feature-rich, high-performance offline-first billing and Point of Sale (POS) application built with Flutter. Designed for seamless retail checkout operations featuring barcode scanning, thermal Bluetooth printing, and robust local data persistence.
 
 ## Screenshot
 
-
+<p align="center">
 https://github.com/user-attachments/assets/f2d16454-5408-43b3-b207-cd843bbc2c9e
+</p>
 
 
-
-## 🎯 Project Scope
+## Project Scope
 
 This application serves as a complete offline POS system for small to medium-sized retail shops. It streamlines the checkout process, catalog management, and receipt generation securely entirely on-device.
 
@@ -20,7 +20,7 @@ This application serves as a complete offline POS system for small to medium-siz
 - **Shop Settings & Customization**: Centrally managed shop details printed dynamically on receipts.
 - **Offline-First Architecture**: Powered by `Hive` for lightning-fast localized NoSQL data storage. No active internet connectivity required.
 
-## 🛠 Tech Stack & Architecture
+## Tech Stack & Architecture
 
 Built leveraging industry-standard architectural principles (Clean Architecture & Feature-Driven Design) ensuring scalability, separation of concerns, and robust testability. 
 
@@ -57,7 +57,7 @@ lib/
 
 *Note: Each feature is further subdivided internally into Clean Architecture layers: `data`, `domain`, and `presentation`.*
 
-## 💡 Use Cases
+## Use Cases
 
 - **Rapid Billing Entry**: A cashier launches the app, navigates to the checkout page, and uses the device camera to instantly scan product barcodes. The products are added to the cart, the total is calculated including taxes, and a receipt is finalized.
 - **Physical Receipt Generation**: After checkout confirmation, the app triggers a connected external Bluetooth thermal POS printer to instantly print an itemized paper receipt with the shop’s header.
@@ -94,8 +94,11 @@ lib/
    flutter run
    ```
 
-## 🤝 Contributing Guidelines
-As a senior-focused project, please adhere to:
-1. **Clean Architecture Rules**: Maintain strict boundaries between `domain`, `data`, and `presentation` layers.
-2. **Immutable States**: Emit only immutable states from BLoCs utilizing `equatable`.
-3. **No Direct Exceptions in Domain**: Utilize `fpdart`'s `Either<Failure, Type>` pattern to handle control flow for exceptions.
+---
+
+## 📜 License & Contribution
+This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details. 
+
+Feel free to fork it, report bugs, or submit pull requests to improve the billing flow or add more hardware integrations! 
+
+Built with ❤️ using Flutter.
